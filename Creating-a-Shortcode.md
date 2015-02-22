@@ -12,26 +12,28 @@ _We've included a **Hello Dolly** sample shortcode to help you through, you'll b
 * Use the shortcode template file [`lib/shortcode/template.php`](https://github.com/gambitph/Page-Builder-Sandwich/blob/master/lib/shortcode/template.php) as reference. 
 * Jetpack shortcodes being ported should follow the [`lib/shortcode/template-jetpack.php`](https://github.com/gambitph/Page-Builder-Sandwich/blob/master/lib/shortcode/template-jetpack.php) as reference.
 * All translatable strings should be wrapped in `__( 'Some text', 'pbsandwich' )`
-* Shortcodes use **Shortcake UI** to build its add/edit interface. This means:
+* Use **Shortcake UI** to build its add/edit interface. This means:
   * Shortcode output should be echoed out
   * Call `ob_start();` before the echo
   * Call `return ob_get_clean();` after the echo
   * Use `shortcode_ui_register_for_shortcode` to create the Shortcake UI
-* Edit `pb-sandwich.php` and add a `require_once( PBS_PATH . 'lib/shortcode/myshortcode.php' );` to include your new shortcode.
+  * More info in the *template files* or in the [Shortcake UI repo](https://github.com/fusioneng/Shortcake)
+* Include your shortcode by editing `pb-sandwich.php` and adding a `require_once( PBS_PATH . 'lib/shortcode/myshortcode.php' );` to include your new shortcode.
 
 ---
 
 # All Jetpack shortcodes must...
 * register a **Shortcake UI**
-* have the default form of the Jetpack shortcode should work
-* reuse as much Jetpack code as possible if the shortcode is modified
+* have the default form of the Jetpack shortcode in working condition
+* reuse as much Jetpack code as possible if the shortcode is somehow modified
 
 # All shortcodes must...
 * register a **Shortcake UI**
 * be in a separate `.php` file in **lib/shortcode**
 * be prefixed with `pbs_` *(e.g. `pbs_toggle`)*
 * have its output wrapped in a `<div class="sandwich">`
-* have styles placed in their designated `scss` files
+* `require_once`d in `pb-sandwich.php`
+* have styles placed in their designated `scss` files *(see below)*
 
 ---
 
@@ -52,7 +54,7 @@ _We've included a **Hello Dolly** sample shortcode to help you through, you'll b
 * Be sure to namespace/wrap your styles with the `.sandwich` selector to avoid conflicts
 
 `scss/frontend.scss`
-* Add all *required* Bootstrap files here
+* Import all *required* Bootstrap files here. The Bootstrap source is already in the repo, all you need is to `@import` them
 
 ---
 
@@ -60,7 +62,7 @@ _We've included a **Hello Dolly** sample shortcode to help you through, you'll b
 
 * The editor style is different from the frontend styles
 * Mimic the frontend styles as much as possible
-* The editor should **not** be functional. (e.g. For a toggle shortcode, the shortcode should be the toggle shortcode with the content open)
+* The editor should **not** be functional. (e.g. For a toggle shortcode, the shortcode should be the toggle shortcode with the contents open)
 
 **Files to optionally create/edit**
 
@@ -69,7 +71,7 @@ _We've included a **Hello Dolly** sample shortcode to help you through, you'll b
 * Be sure to namespace/wrap your styles with the `body#tinymce.wp-editor .sandwich` selector to properly target the shortcode
 
 `scss/editor.scss`
-* Add all *required* Bootstrap files here.
+* Import all *required* Bootstrap files here. The Bootstrap source is already in the repo, all you need is to `@import` them
 
 ---
 
