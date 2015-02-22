@@ -1,6 +1,6 @@
-The build process is handled by Composer (you guessed differently huh?)
+**The build process is handled by Composer (you guessed differently huh?)**
 
-To build it, you first need to install Composer. Run:
+You first need to install Composer. Run:
 
 ```curl -sS https://getcomposer.org/installer | php```
 
@@ -8,11 +8,11 @@ or
 
 ```php -r "readfile('https://getcomposer.org/installer');" | php```
 
-from your command line.
+from your command line to install composer.phar.
 
 Then to build it, run:
 
-```./make.sh```
+```./make.sh ```
 
 or
 
