@@ -1,16 +1,16 @@
 # Viewing the sample shortcode
 
-_We've included a **Hello Dolly** sample shortcode to help you through, you'll be able to see this shortcode if you have your **WP_DEBUG** set to `true`_
+_We've included a **Hello Dolly** sample shortcode to help you through, you'll be able to see this shortcode if you have your `WP_DEBUG` set to `true`_
 
-#### Hello Dolly shortcode files of interest:
+#### Hello Dolly shortcode file of interest:
 
-* `lib/shortcode/hello-dolly.php`
+* [`lib/shortcode/hello-dolly.php`](https://github.com/gambitph/Page-Builder-Sandwich/blob/master/lib/shortcode/hello-dolly.php)
 
 # Creating a shortcode
 
 * Create a new shortcode file in `lib/shortcode/myshortcode.php`
-* Use the shortcode template file `lib/shortcode/template.php` as reference. 
-* Jetpack shortcodes being ported should follow the `lib/shortcode/template-jetpack.php` as reference.
+* Use the shortcode template file [`lib/shortcode/template.php`](https://github.com/gambitph/Page-Builder-Sandwich/blob/master/lib/shortcode/template.php) as reference. 
+* Jetpack shortcodes being ported should follow the [`lib/shortcode/template-jetpack.php`](https://github.com/gambitph/Page-Builder-Sandwich/blob/master/lib/shortcode/template-jetpack.php) as reference.
 * All translatable strings should be wrapped in `__( 'Some text', 'pbsandwich' )`
 * Shortcodes use **Shortcake UI** to build its add/edit interface. This means:
   * Shortcode output should be echoed out
@@ -78,7 +78,7 @@ _We've included a **Hello Dolly** sample shortcode to help you through, you'll b
 * Styles here are for the administration screen
   * Modal window styles
   * Shortcake UI styles
-  * **Not the visual editor**
+  * **Not for visual editor styles**
 
 **Files to optionally create/edit**
 
