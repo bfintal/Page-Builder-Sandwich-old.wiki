@@ -17,3 +17,11 @@ Click on **Add Media**, then **Insert Post Element**. Click on one, edit its set
 ### Do I need Jetpack installed to make this work?
 
 *Nope,* although if you have it activated, then additional widgets and shortcodes will become available in Sandwich.
+
+### Where can I report bugs?
+
+You can do so in our [Issue Tracker](https://github.com/gambitph/Page-Builder-Sandwich/issues)
+
+### I want to contribute!
+
+Take a look at the [Page Builder Sandwich GitHub Repository](https://github.com/gambitph/Page-Builder-Sandwich/), star it, do a pull request, we're grateful for any help
