@@ -8,3 +8,7 @@
 # User Resources
 
 * [How do I add shortcodes?](https://github.com/gambitph/Page-Builder-Sandwich/wiki/How-do-I-add-shortcodes%3F)
+
+# External Resources
+
+* [A good tutorial on templates](https://lkwdwrd.com/wp-template-js-templates-wp/)
