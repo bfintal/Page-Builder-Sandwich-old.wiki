@@ -24,7 +24,7 @@ function test_add_button( $toolbarHtml ) {
 }
 ```
 
-# `pbs_column_toolbar_vars` filter
+# `pbs_column_vars` filter
 
 Modify the column variables that are used in various locations in the column javascript. The variables mostly contain translatable strings.
 
