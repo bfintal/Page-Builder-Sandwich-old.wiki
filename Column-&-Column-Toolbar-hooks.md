@@ -1,3 +1,5 @@
+# Deprecated in favor of: [Adding Toolbar Buttons](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Adding-Toolbar-Buttons)
+
 # `pbs_column_toolbar_pre` action
 
 Prepend HTML to add in the column toolbar. The function should echo out valid template HTML.
