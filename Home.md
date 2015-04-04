@@ -1,7 +1,7 @@
 # Extending Sandwich
 
 * [Adding Toolbar Buttons](Adding-Toolbar-Buttons)
-* [Creating a shortcode](Creating-a-Shortcode)
+* [Creating a Shortcode with UI](Creating-a-Shortcode)
 
 
 # User Resources
