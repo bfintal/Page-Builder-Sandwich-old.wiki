@@ -1,20 +1,20 @@
 # Extending Sandwich
 
-* [Adding Toolbar Buttons](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Adding-Toolbar-Buttons)
+* [Adding Toolbar Buttons](Adding-Toolbar-Buttons)
 * [Creating a shortcode](Creating-a-Shortcode)
 
 
 # User Resources
 
-* [How do I add shortcodes?](https://github.com/gambitph/Page-Builder-Sandwich/wiki/How-do-I-add-shortcodes%3F)
+* [How do I add shortcodes?](How-do-I-add-shortcodes%3F)
 
 
 # Core Development
 
-* [Building the plugin](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Building-the-plugin)
-* [Creating a shortcode](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Creating-a-Shortcode)
-* [Adding Toolbar Buttons](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Adding-Toolbar-Buttons)
-* ~~[Column & Column Toolbar](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Column-&-Column-Toolbar-hooks)~~ *(deprecated)*
+* [Building the plugin](Building-the-plugin)
+* [Creating a shortcode](Creating-a-Shortcode-for-Inclusion-in-Core)
+* [Adding Toolbar Buttons](Adding-Toolbar-Buttons)
+* ~~[Column & Column Toolbar](Column-&-Column-Toolbar-hooks)~~ *(deprecated)*
 
 
 # External Resources
