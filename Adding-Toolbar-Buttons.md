@@ -1,3 +1,5 @@
+<p align="center"><img src="../images/toolbar.jpg" width="400"/><br><cite>An image's toolbar</cite></p>
+
 You can add toolbar buttons if you want to perform some actions on shortcodes or views in Sandwich. Sandwich core has a bunch of toolbar buttons already implemented such as clone, adjust columns and edit columns. Sandwich pro extends this further by adding more functionality such as responsive buttons to hide or show rows in desktop, tablet or mobile screens.
 
 Adding toolbar buttons is done in 2 parts:
