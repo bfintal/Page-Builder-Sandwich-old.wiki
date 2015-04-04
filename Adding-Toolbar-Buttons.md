@@ -1,5 +1,3 @@
-# Adding a toolbar button
-
 You can add toolbar buttons if you want to perform some actions on shortcodes or views in Sandwich. Sandwich core has a bunch of toolbar buttons already implemented such as clone, adjust columns and edit columns. Sandwich pro extends this further by adding more functionality such as responsive buttons to hide or show rows in desktop, tablet or mobile screens.
 
 Adding toolbar buttons is done in 2 parts:
@@ -7,7 +5,7 @@ Adding toolbar buttons is done in 2 parts:
 1. Add the button with the `pbs_toolbar_buttons` filter in PHP, then
 2. Perform the actions on the element using Javascript
 
-## 1. Add the button with the `pbs_toolbar_buttons` filter in PHP
+# 1. Add the button with the `pbs_toolbar_buttons` filter in PHP
 
 The filter `pbs_toolbar_buttons` makes available the `$toolbarButtons` array variable that contains all the toolbar buttons that will be added. To add buttons, you will have to add them to this array.
 
@@ -42,7 +40,7 @@ This adds a button with the icon `dashicons-admin-links` that fires the action `
 
 
 
-## 2. Perform the actions on the element using Javascript
+# 2. Perform the actions on the element using Javascript
 
 In this step you will need to create a TinyMCE plugin to accomodate the Javascript code that will be executed when your toolbar button is clicked (don't worry, it's not that long).
 
