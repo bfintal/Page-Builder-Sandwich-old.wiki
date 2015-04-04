@@ -1,7 +1,7 @@
 # Extending Sandwich
 
 * [Adding Toolbar Buttons](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Adding-Toolbar-Buttons)
-* [Creating a shortcode](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Creating-a-Shortcode)
+* [Creating a shortcode](Creating-a-Shortcode)
 
 
 # User Resources
