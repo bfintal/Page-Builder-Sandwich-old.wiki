@@ -11,8 +11,9 @@
 
 # Core Development
 
-* [Creating a shortcode](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Creating-a-Shortcode)
 * [Building the plugin](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Building-the-plugin)
+* [Creating a shortcode](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Creating-a-Shortcode)
+* [Adding Toolbar Buttons](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Adding-Toolbar-Buttons)
 * ~~[Column & Column Toolbar](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Column-&-Column-Toolbar-hooks)~~ *(deprecated)*
 
 
