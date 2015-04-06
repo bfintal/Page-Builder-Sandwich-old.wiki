@@ -1,4 +1,4 @@
-<p align="center"><img src="images/tgm.jpg" width="400"/><br><cite>Recommend PB Sandwich in your theme</cite></p>
+<p align="center"><img src="images/tgm.jpg" width="450"/><br><cite>Recommend PB Sandwich in your theme</cite></p>
 
 If you are a theme author and you find PB Sandwich useful and helpful, or if you have extended the functionality of PB Sandwich in your theme code, you may want to include the plugin directly into your theme.
 
