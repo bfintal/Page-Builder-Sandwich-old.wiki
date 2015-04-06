@@ -1,6 +1,6 @@
 <p align="center"><img src="images/tgm.jpg" width="450"/><br><cite>Recommend PB Sandwich in your theme</cite></p>
 
-If you are a theme author and you find PB Sandwich useful and helpful, or if you have extended the functionality of PB Sandwich in your theme code, you may want to include the plugin directly into your theme.
+If you are a theme author and you find PB Sandwich awesome, or maybe you have extended the functionality of PB Sandwich in your theme code, you may want to include the plugin directly into your theme.
 
 **Do *NOT* include the plugin files directly into your theme/plugin.** I can't emphasize this enough, if you include the files directly in your theme, then you lose the ability for plugin security, bug and feature updates!
 
