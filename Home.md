@@ -1,5 +1,6 @@
 # Extending Sandwich
 
+* (Including-PB-Sandwich-Into-Your-Theme)
 * [Adding Toolbar Buttons](Adding-Toolbar-Buttons)
 * [Creating a Shortcode with UI](Creating-a-Shortcode)
 
