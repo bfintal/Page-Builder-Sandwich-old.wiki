@@ -44,7 +44,7 @@ This adds a button with the icon `dashicons-admin-links` that fires the action `
 
 # 2. Perform the actions on the element using Javascript
 
-In this step you will need to create a TinyMCE plugin to accomodate the Javascript code that will be executed when your toolbar button is clicked (don't worry, it's not that long).
+In this step you will need to create a TinyMCE plugin to accomodate the Javascript code that will be executed when your toolbar button is clicked (don't worry, it's not that long). If you already have a TinyMCE plugin of your own, you can use that one and skip to the next piece of code below.
 
 **Example**
 
