@@ -88,6 +88,8 @@ Now we create our `js/mytoolbar.js` script that will house the action for the to
 })();
 ```
 
+The event being listened to for toolbar events names are formatted as `toolbar-{action}`. In our example, our `action` name is `my-button` (in the first part in #1), so we're listening for the event `toolbar-my-button`.
+
 Now every time our button is clicked, your browser should popup an alert that says **"Hello Sandwich"**. It would also display some console debugging information on the variable `e`. 
 
 The `e` variable contains various information regarding the toolbar click event, you can use this to manipulate your content. Here's what's inside the `e` variable:
