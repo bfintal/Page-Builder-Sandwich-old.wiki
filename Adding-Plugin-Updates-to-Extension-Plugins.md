@@ -1,4 +1,4 @@
-<p align="center"><img src="images/updater.jpg" width="500"/><br><cite>PB Sandwich Extension License admin page</cite></p>
+<p align="center"><img src="images/updater.jpg"/><br><cite>PB Sandwich Extension License admin page</cite></p>
 
 Plugin extensions that are being sold in [pbsandwi.ch](http://pbsanwdi.ch) through [EDD](http://easydigitaldownloads.com) can have updates pushed to installations with an active license key.
 
