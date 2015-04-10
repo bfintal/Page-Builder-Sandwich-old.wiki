@@ -30,7 +30,7 @@ This script adds the extension *"My Cool Extension"* to the Extension License Ac
 |-----------|------|---------|-------------|
 | store_url | string |  | The URL to the store with EDD where the extension is available. e.g. [http://pbsandwi.ch](http://pbsandwi.ch) |
 | name | string |  | The name of the extension. **This should match the download name in EDD extactly.** |
-| file | string |  | The full path of the main script of the extension plugin. The value here should be the **__FILE__** value when called from the main plugin script. |
+| file | string |  | The full path of the main script of the extension plugin. The value here should be the `__FILE__` value when called from the main plugin script. |
 | version | string |  | The current version of the extension which will be checked against the version specified in the `store_url`, to determine if an update is needed. |
 | author | string |  | The author name |
 | url | string |  | The URL where the extension is available. This turns the extension name in the license area into a link. |
