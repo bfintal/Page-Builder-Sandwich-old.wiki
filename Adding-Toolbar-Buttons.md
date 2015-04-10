@@ -38,7 +38,7 @@ This adds a button with the icon `dashicons-admin-links` that fires the action `
 | icon | string | dashicons dashicons-edit | The class used for the icon. You can enter any class or classes here. [Dashicons](https://developer.wordpress.org/resource/dashicons) are automatically included in the WordPress admin and can be readily used. |
 | label | string |  | The tooltip label for the button, or the label to display. If the `action` parameter above is left blank, the value here will be displayed as a label instead.<br><br>You can also enter a pipe `|` here to display a separator. |
 | shortcode | string/array |  | You can specify which shortcodes the toolbar button should be displayed on in this parameter. Leaving this blank will display the button in the toolbar of all shortcodes (except in column/row toolbars).<br><br>If you want to put column and row toolbar buttons, you will need to specifically place `column` or `row` here.<br>You can use an *array* of names here for buttons for multiple shortcodes. |
-| priority | number | 10 | The priority/placement of the toolbar button. A priority of:<ul><li>**>= 100** will display the button before the edit button,</li><li>**>= 0** between the edit and delete buttons,</li><li>**< 0** after the delete button.</li></ul> |
+| priority | number | 10 | The priority/placement of the toolbar button. A priority of:<ul><li>**>= 100** will display the button before the edit button,</li><li>**>= 0** between the edit and delete buttons,</li><li>**< 0** after the delete button. Negative values are accepted as well, but the numbering order for negative values must be reversed to properly display in the correct order.</li></ul> |
 
 
 
