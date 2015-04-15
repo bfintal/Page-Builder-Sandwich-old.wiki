@@ -9,6 +9,7 @@ Editor events require are Javascript events and are done within the scope of Tin
 This event is fired when the toolbar appears.
 
 **Event object properties**
+
 | Property | Type | Description |
 |----------|------|-------------|
 | editor | object | The current TinyMCE editor instance |
