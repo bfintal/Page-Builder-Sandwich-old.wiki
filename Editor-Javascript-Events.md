@@ -30,3 +30,26 @@ editor.on('show-toolbar', function(e) {
     }
 });
 ```
+
+# `toolbar-{action}`
+
+This event gets fired when a toolbar button is clicked. See [Adding Toolbar Buttons](https://github.com/gambitph/Page-Builder-Sandwich/wiki/Adding-Toolbar-Buttons) for more information on creating toolbar buttons.
+
+**Event object properties**
+
+| Property | Type | Description |
+|-----------|------|-------------|
+| action | string | The name of the action called |
+| editor | object | The editor instance where the toolbar button event was fired |
+| shortcode | string | The name of the shortcode that triggered the toolbar button event. This can be used to perform different actions depending on the shortcode. |
+| target | object | The element inside the editor that represents the shortcode |
+
+**Example**
+
+*Display an alert when `my-button` toolbar button is clicked*
+
+```
+editor.on('toolbar-my-button', function(e) {
+    alert( 'Hello Sandwich' );
+});
+```
