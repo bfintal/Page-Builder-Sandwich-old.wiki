@@ -4,6 +4,7 @@
 * [Adding Toolbar Buttons](Adding-Toolbar-Buttons)
 * [Creating a Shortcode with UI](Creating-a-Shortcode)
 * [Adding Plugin Updates to Extension Plugins](Adding-Plugin-Updates-to-Extension-Plugins)
+* [Editor Javascript Events](Editor-Javascript-Events)
 
 # User Resources
 
